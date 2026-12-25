@@ -1,6 +1,6 @@
 {
- "generated_at_et": "2026-12-24T19:48:59-05:00",
- "generated_date_et": "2026-12-24",
+ "generated_at_et": "2026-12-25T17:02:59-05:00",
+ "generated_date_et": "2026-12-25",
  "as_of": "2026-12-24",
  "source": "Yahoo Finance (yfinance, daily close, unadjusted)",
  "fields": {
@@ -17,8 +17,10 @@
   "closes": "直近10営業日の終値"
  },
  "stale_symbols": [],
- "missing_symbols": [],
- "data_hash": "db42b732bc6a5aee",
+ "missing_symbols": [
+  "ARM"
+ ],
+ "data_hash": "6cc84e13e95e7050",
  "indices": {
   "S&P 500": {
    "symbol": "^GSPC",
@@ -627,61 +629,6 @@
     {
      "date": "2026-12-24",
      "close": 398.38
-    }
-   ]
-  },
-  "ARM": {
-   "as_of": "2026-12-24",
-   "last": 184.79,
-   "prev": 187.6,
-   "d1_pct": -1.5,
-   "w1_ref": "2026-12-18",
-   "w1_pct": -5.36,
-   "m1_ref": "2026-11-24",
-   "m1_pct": 14.38,
-   "ytd_pct": 69.05,
-   "hi52": 439.46,
-   "lo52": 104.55,
-   "closes": [
-    {
-     "date": "2026-12-11",
-     "close": 156.95
-    },
-    {
-     "date": "2026-12-14",
-     "close": 151.9
-    },
-    {
-     "date": "2026-12-15",
-     "close": 156.44
-    },
-    {
-     "date": "2026-12-16",
-     "close": 170.79
-    },
-    {
-     "date": "2026-12-17",
-     "close": 192.6
-    },
-    {
-     "date": "2026-12-18",
-     "close": 195.25
-    },
-    {
-     "date": "2026-12-21",
-     "close": 197.2
-    },
-    {
-     "date": "2026-12-22",
-     "close": 187.13
-    },
-    {
-     "date": "2026-12-23",
-     "close": 187.6
-    },
-    {
-     "date": "2026-12-24",
-     "close": 184.79
     }
    ]
   },
